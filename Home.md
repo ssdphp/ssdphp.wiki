@@ -40,5 +40,7 @@
 
     }
 
-3.浏览器输入 比如 http://project.admin.ssdphp.com 就可以访问到，project下面的admin模块
+3.浏览器输入 
+
+比如 http://project.admin.ssdphp.com 就可以访问到，project下面的admin模块
 
